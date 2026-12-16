@@ -1,0 +1,5 @@
+# Alan adını değiştirirseniz bu adresi js/config.js içindeki siteUrl ile aynı yapın.
+User-agent: *
+Allow: /
+
+Sitemap: https://elitvizyonmedya.github.io/elitx/sitemap.xml
