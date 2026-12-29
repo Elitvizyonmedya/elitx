@@ -23,7 +23,7 @@ Tüm iletişim bilgileri **`js/config.js`** içindedir. Sayfadaki telefon, e-pos
 | `email` | `batirel16@gmail.com` | Gerçek posta kutusu |
 | `location` | `İstanbul, Türkiye` | Adres satırı |
 | `social.*` | boş | Instagram, LinkedIn, X ve GitHub adresleri |
-| `siteUrl` | `https://elitvizyonmedya.github.io/elitx` | Yayın alan adı |
+| `siteUrl` | `https://elitvizyon.net/elitx` | Yayın alan adı |
 | `formEndpoint` | `null` | Form servisi adresi (aşağıya bakın) |
 
 `siteUrl` değişince şunları da aynı alan adıyla güncelleyin: `sitemap.xml`, `robots.txt` ve sayfalardaki `canonical` / Open Graph adresleri. İletişim metinleri için sayfaları tek tek değiştirmeniz gerekmez.

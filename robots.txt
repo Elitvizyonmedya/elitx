@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elitvizyonmedya.github.io/elitx/sitemap.xml
+Sitemap: https://elitvizyon.net/elitx/sitemap.xml
