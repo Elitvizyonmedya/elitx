@@ -7,7 +7,7 @@
 window.ELITX = {
   /* Yayın alan adı. sitemap.xml, robots.txt ve sayfa içindeki
      canonical / Open Graph adresleriyle aynı olmalıdır. */
-  siteUrl: "https://elitvizyonmedya.github.io/elitx",
+  siteUrl: "https://elitvizyon.net/elitx",
 
   email: "batirel16@gmail.com",
 

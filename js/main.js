@@ -3,7 +3,7 @@
   "use strict";
 
   var SITE = window.ELITX || {};
-  var PLACEHOLDER_ORIGIN = "https://elitvizyonmedya.github.io/elitx";
+  var PLACEHOLDER_ORIGIN = "https://elitvizyon.net/elitx";
 
   function $(sel, root) {
     return (root || document).querySelector(sel);
